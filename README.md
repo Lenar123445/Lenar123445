@@ -1,16 +1,23 @@
-## Hi there 👋
+# Ленар Сайфуллин
 
-<!--
-**Lenar123445/Lenar123445** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend-разработчик из Казани. Работаю с Vue 3 и TypeScript. Мне интересны интерфейсы, в которых пользователь видит, что происходит с данными, и может продолжить работу после сбоя.
 
-Here are some ideas to get you started:
+В системе документооборота я реализовал очередь загрузки файлов, статусы и повторную отправку. В проекте GranulAI занимался визуализацией результатов анализа микроснимков порошка для 3D-печати.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Что посмотреть в коде
+
+| Проект | Задача | Реализация |
+| --- | --- | --- |
+| [Expert Polymer](https://github.com/Lenar123445/expert-polymer) | Показать путь от загрузки микроснимка до экрана результатов | Vue 3, Vite, деморежим анализа, API на Express |
+| [Кошачий Pinterest](https://lenar123445.github.io/frontend-challenge/) | Подгружать карточки по мере прокрутки и сохранять избранное | [JavaScript, IntersectionObserver, localStorage](https://github.com/Lenar123445/frontend-challenge) |
+| [Трекер привычек](https://github.com/Lenar123445/HabitsApp) | Сохранять выбранный фильтр при изменении списка | JavaScript, Model–View–Presenter, тесты на Node.js |
+
+## Чем пользуюсь
+
+- Интерфейсы — Vue 3, Pinia, Quasar, TypeScript, JavaScript, HTML и CSS.
+- API и данные — REST, Axios, Node.js, SQL.
+- Инструменты — Git, Docker, GitLab CI.
+
+Учусь в магистратуре КФУ по направлению «Прикладная информатика». Ищу Junior Frontend позицию или стажировку в Казани или удалённо.
+
+[Хабр Карьера](https://career.habr.com/sayfullinlenar) · [Публикация о распознавании частиц](https://doi.org/10.18720/IEP/2025.2/138)
